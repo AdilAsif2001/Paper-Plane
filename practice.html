@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Practice </title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+  <header>
+    <h1>Paper Pilot</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="getting-started.html">Getting Started</a>
+      <a href="tutorial.html">Tutorial</a>
+      <a href="practice.html">Practice</a>
+      <a href="tips.html">Tips</a>
+    </nav>
+  </header>
+
+  <main>
+    <title>Paper Pilot - Practice</title>
+
+<main>
+  <h2>Quick Quiz</h2>
+  <div class="quiz-box">
+    <div id="quiz-area"></div>
+    <button onclick="checkQuiz()" class="btn">Check Answers</button>
+    <p id="quiz-result"></p>
+  </div>
+
+  <h2>Launch Checklist</h2>
+  <div class="quiz-box">
+    <label><input type="checkbox" id="check1"> Wings are level with each other</label><br><br>
+    <label><input type="checkbox" id="check2"> Center crease is sharp</label><br><br>
+    <label><input type="checkbox" id="check3"> Nose is not bent</label><br><br>
+    <label><input type="checkbox" id="check4"> Held at the middle, not the back</label>
+  </div>
+</main>
+
+<script src="script.js"></script>
+  </main>
+
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+  }
+</script>
+</body>
+</html>

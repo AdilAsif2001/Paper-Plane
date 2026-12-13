@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper Pilot - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+  <header>
+    <h1>Paper Pilot</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="getting-started.html">Getting Started</a>
+      <a href="tutorial.html">Tutorial</a>
+      <a href="practice.html">Practice</a>
+      <a href="tips.html">Tips</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Learn to Fold a Paper Airplane</h2>
+      <p>This site teaches you how to fold a paper airplane that actually flies straight. No experience needed.</p>
+      <a href="getting-started.html" class="btn">Start Here</a>
+    </section>
+
+    <section>
+      <h2>What You Will Learn</h2>
+      <ul>
+        <li>What kind of paper works best</li>
+        <li>How to fold the classic Dart step by step</li>
+        <li>How to throw it so it flies far</li>
+        <li>How to fix a plane that keeps crashing</li>
+      </ul>
+    </section>
+  </main>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+  }
+  
+</script>
+</body>
+</html>
